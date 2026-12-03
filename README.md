@@ -91,7 +91,7 @@ The dashboard uses DAX measures, interactive slicers, and cross-filtering to exp
 
 ## Dashboard Preview
 
-![E-Commerce Sales Dashboard](Screenshot)
+![E-Commerce Sales Dashboard](Dashboard.png)
 
 ## Dataset
 
