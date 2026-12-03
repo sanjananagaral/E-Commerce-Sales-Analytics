@@ -21,7 +21,7 @@ The analysis covers sales trends, revenue, orders, country-wise performance, and
 E-Commerce-Sales-Analytics/
 │
 ├── Python/
-│   └── Ecommerce_Sales_Analysis.ipynb
+│   └── Ecommerce_Sales.ipynb
 │
 ├── SQL/
 │   └── Sales_Analysis.sql
@@ -30,7 +30,7 @@ E-Commerce-Sales-Analytics/
 │   └── Ecommerce_Sales_Dashboard.pbix
 │
 ├── Screenshots/
-│   └── Dashboard_Screenshot.png
+│   └── Dashboard.png
 │
 └── README.md
 ```
